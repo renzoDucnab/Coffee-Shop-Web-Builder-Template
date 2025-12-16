@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Bliss - Simple & Beautiful</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-dark': '#2E1E1E',   // Deep Coffee Black (Primary BG)
+                        'brand-cream': '#F9F6F1',  // Light Cream/Off-White (Contrast BG)
+                        'brand-accent': '#A0522D', // Sienna Brown (Accent/Button)
+                        'text-light': '#D6C3B6',   // Light Tan Text
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #2E1E1E; /* Default text color */
+        }
+        
+        .hero-bg {
+            background-image: url('https://picsum.photos/1920/1080?coffee,minimal,overhead');
+            background-size: cover;
+            background-position: center;
+            height: 90vh; 
+        }
+
+        section {
+            padding: 6rem 0; /* py-24 */
+        }
+
+        /* Hover effect for service cards */
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body class="bg-brand-cream">
+
+    <header class="sticky top-0 z-50 bg-brand-dark text-text-light shadow-xl">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center py-4">
+            <a href="#home" class="text-3xl font-heading font-extrabold tracking-wider hover:text-white transition duration-300">
+                BLISS.
+            </a>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-brand-accent font-medium transition duration-300">Home</a>
+                <a href="#menu" class="hover:text-brand-accent font-medium transition duration-300">Menu</a>
+                <a href="#beans" class="hover:text-brand-accent font-medium transition duration-300">Beans</a>
+                <a href="#visit" class="hover:text-brand-accent font-medium transition duration-300">Visit Us</a>
+            </nav>
+
+            <button class="md:hidden text-text-light hover:text-white" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <nav id="mobile-menu" class="hidden md:hidden bg-brand-dark/95 text-center pb-2 border-t border-gray-700">
+            <a href="#home" class="block py-2 text-text-light hover:bg-brand-accent hover:text-white">Home</a>
+            <a href="#menu" class="block py-2 text-text-light hover:bg-brand-accent hover:text-white">Menu</a>
+            <a href="#beans" class="block py-2 text-text-light hover:bg-brand-accent hover:text-white">Beans</a>
+            <a href="#visit" class="block py-2 text-text-light hover:bg-brand-accent hover:text-white">Visit Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-bg flex items-center justify-center text-center">
+            <div class="bg-brand-dark bg-opacity-70 p-10 md:p-16 rounded-lg max-w-4xl mx-4 border-4 border-brand-accent shadow-2xl">
+                <p class="text-lg uppercase tracking-widest text-text-light mb-2">The Perfect Morning Ritual</p>
+                <h1 class="text-6xl md:text-8xl font-heading font-extrabold text-brand-cream leading-none">
+                    Coffee Bliss
+                </h1>
+                <p class="text-xl md:text-2xl text-text-light mt-4 mb-8 font-light italic">
+                    Where quality meets comfort in every single cup.
+                </p>
+                <a href="#menu" class="inline-block px-10 py-4 bg-brand-accent text-brand-cream font-bold text-lg rounded-full shadow-lg hover:bg-brand-dark hover:border-brand-accent hover:text-white border-2 border-transparent transition duration-300 transform hover:scale-105">
+                    Explore Our Menu
+                </a>
+            </div>
+        </section>
+
+        <section id="menu" class="bg-brand-cream">
+            <div class="max-w-7xl mx-auto px-6 text-center">
+                <h2 class="text-5xl font-heading font-bold mb-4 text-brand-dark">Our Handcrafted Menu</h2>
+                <p class="text-xl mb-12 text-gray-600 max-w-2xl mx-auto">Focused on simple ingredients and exceptional execution.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-xl card-hover transition duration-300">
+                        <img src="https://picsum.photos/400/300?espresso" class="w-full h-48 object-cover rounded-md mb-4 shadow-inner" alt="Espresso">
+                        <h3 class="text-2xl font-heading font-bold text-brand-accent mb-2">Signature Espresso</h3>
+                        <p class="text-gray-600">Rich, intense, and perfectly pulled. The foundation of everything we brew.</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-lg shadow-xl card-hover transition duration-300">
+                        <img src="https://picsum.photos/400/300?latte" class="w-full h-48 object-cover rounded-md mb-4 shadow-inner" alt="Latte">
+                        <h3 class="text-2xl font-heading font-bold text-brand-accent mb-2">Velvet Latte</h3>
+                        <p class="text-gray-600">Creamy steamed milk meets our balanced espresso, available hot or iced.</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-lg shadow-xl card-hover transition duration-300">
+                        <img src="https://picsum.photos/400/300?pastry" class="w-full h-48 object-cover rounded-md mb-4 shadow-inner" alt="Pastry">
+                        <h3 class="text-2xl font-heading font-bold text-brand-accent mb-2">Artisan Pastries</h3>
+                        <p class="text-gray-600">Freshly baked croissants, scones, and danishes delivered every morning.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="beans" class="bg-brand-dark text-text-light">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1">
+                    <h2 class="text-5xl font-heading font-bold mb-4 text-brand-cream">Source the Finest Beans</h2>
+                    <p class="text-xl mb-6 font-light">
+                        We travel the globe (virtually) to partner with sustainable farmers, ensuring our beans are ethically sourced and flawlessly roasted in small batches right here.
+                    </p>
+                    <p class="mb-6 text-text-light">
+                        Every batch is tested for consistency and quality, guaranteeing you the freshest and most flavourful coffee, whether you buy a cup or a bag.
+                    </p>
+                    <a href="#visit" class="inline-block px-8 py-3 bg-brand-accent text-white font-semibold rounded-lg shadow-md hover:bg-brand-cream hover:text-brand-dark transition duration-300">
+                        Shop Our Roasts &rarr;
+                    </a>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <img src="https://picsum.photos/600/400?coffee,roaster,beans" class="w-full h-auto rounded-lg shadow-2xl border-4 border-brand-accent" alt="Coffee beans being roasted">
+                </div>
+            </div>
+        </section>
+
+        <section id="visit" class="bg-brand-cream text-center">
+            <div class="max-w-3xl mx-auto px-6">
+                <h2 class="text-5xl font-heading font-bold mb-4 text-brand-dark">Find Your Bliss</h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    Stop by our location for an exceptional experience. Follow the aroma!
+                </p>
+                
+                <div class="bg-white p-8 rounded-lg shadow-2xl inline-block">
+                    <p class="text-2xl font-heading text-brand-accent mb-4">Location & Hours</p>
+                    <p class="font-medium text-brand-dark mb-1">123 Brew Lane, Coffee Town, CA</p>
+                    <p class="text-gray-600">Mon - Fri: 7:00 AM - 5:00 PM</p>
+                    <p class="text-gray-600">Sat - Sun: 8:00 AM - 4:00 PM</p>
+                    <a href="https://maps.google.com" target="_blank" class="inline-block mt-4 text-brand-accent hover:underline">
+                        Get Directions
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-brand-dark text-text-light py-8">
+        <div class="max-w-7xl mx-auto px-6 text-center md:flex md:justify-between md:items-center">
+            <p class="text-sm mb-4 md:mb-0">&copy; 2025 Coffee Bliss. Handcrafted in CA.</p>
+            <div class="text-sm space-x-4">
+                <a href="#" class="hover:text-brand-accent">Instagram</a>
+                <a href="#" class="hover:text-brand-accent">Facebook</a>
+                <a href="mailto:hello@blisscoffee.com" class="hover:text-brand-accent">Email Us</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
